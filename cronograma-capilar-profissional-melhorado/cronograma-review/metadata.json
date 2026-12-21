@@ -1,0 +1,8 @@
+{
+  "name": "Cronograma Capilar Profissional",
+  "description": "Landing page B2B para salões de beleza - Kit Cronograma Capilar Profissional Linha OmegaGold com bônus exclusivo de Site Profissional com Diagnóstico Capilar pela MF Cosméticos Profissionais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

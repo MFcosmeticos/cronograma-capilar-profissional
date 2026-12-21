@@ -1,0 +1,14 @@
+HTTP/2 460 
+date: Wed, 09 Sep 2026 18:14:43 GMT
+content-length: 0
+server: cloudflare
+strict-transport-security: max-age=63113852; includeSubDomains; preload
+x-trace-id: 1b879cc59e5d7edb63fecc74a6693ec2
+cf-cache-status: DYNAMIC
+report-to: {"group":"network-errors","max_age":604800,"endpoints":[{"url":"https://aefd.nelreports.net/api/report?cat=bingserp"}]}
+set-cookie: __cf_bm=AgbcJ9KBz0GZbDSrRHDZMxruja_Q4i7wFJ2pu4Wg8X4-1788977683.4963-1.0.1.1-D336imf.5vMeCPvnAPwfEZK5qhpLgJmarEEcWhIWO7d0PQmcAaPnVYi9mcXLcLwGPJG4jNs.8Nt9wYeF3iJdQV0zLeV7UAwSdnS1GaEYGLP8sAbsOMeMxp43UrNw.ewo; HttpOnly; SameSite=None; Secure; Path=/; Domain=copilot.microsoft.com; Expires=Wed, 09 Sep 2026 18:44:43 GMT
+x-cdn-traceid: a3882c99da02300b-SJC
+nel: {"report_to":"network-errors","max_age":604800,"success_fraction":0.01,"failure_fraction":1.0,"include_subdomains":true}
+cf-ray: a3882c99da02300b-SJC
+alt-svc: h3=":443"; ma=86400
+
